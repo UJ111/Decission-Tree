@@ -1,2 +1,3 @@
-# Decission-Tree
+# Predictive Modeling of Legendary Pokémon using Decision Tree Classifier
 Built interpretable Decision Tree model with 96% accuracy after hyperparameter tuning.
+developed a machine learning model to predict whether a Pokémon is legendary or not.Implemented Decision Tree Classifier model, which was trained on a dataset of 800 Pokémon with 13 different features, including stats like HP, Attack, and Defense. I also handled missing values by filling in the 'Type 2' column with the mode of the column. I then evaluated the model's accuracy on a test set. I further fine-tuned the model by testing different maximum depths, with a maximum depth of 2 and 3 achieving the highest accuracy score of 97.5%.The project demonstrated proficiency in data preprocessing and the application of a Decision Tree model, resulting in a highly accurate classification model that could reliably predict legendary Pokémon
